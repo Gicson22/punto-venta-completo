@@ -1,0 +1,2 @@
+A,A,A,100,80,100,100,Proveedor 1,Almacen 1
+B,B,B,100,80,100,100,Proveedor 2,Almacen 2
